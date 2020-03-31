@@ -1,4 +1,4 @@
-Random notes written down while learning the C64 assembly. All code examples are in [Acme](https://sourceforge.net/projects/acme-crossass/) cross-assembler syntax.
+Random notes and examples written down while learning the C64 assembly. Code snippets given in [Acme](https://sourceforge.net/projects/acme-crossass/) cross-assembler syntax.
 
 #### Contents
 
