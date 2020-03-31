@@ -1,6 +1,4 @@
-# Commoore 64 Assembly Cheat Sheet
-
-These are my notes taken while learning the C64 assembly. All code examples are in [Acme](https://sourceforge.net/projects/acme-crossass/) cross-assembler syntax.
+Random notes written down while learning the C64 assembly. All code examples are in [Acme](https://sourceforge.net/projects/acme-crossass/) cross-assembler syntax.
 
 #### Contents
 
@@ -57,17 +55,18 @@ Some important memory locations/registers.
 
 ## Bit Masking
 
-- Each byte/register in memory has 8 bits, thus holding a value within range of 0 and 255.
-- `AND` can be used to turn off (0) certain bits
-- `OR` can be used to turn on (1) certain bits
+Each byte/register in memory has 8 bits, thus holding a value within range of 0 and 255. Logical operators can be used to turn individual bits on/off without altering the others.
 
-Each bit has a place value just like in decimal (ones, tens, hundreds etc):
+- `AND` to turn bits off (0)
+- `OR` to turn bits on (1)
+
+Each bit has a place value much like in decimal (ones, tens, hundreds etc):
 
     Bit#       7   6   5   4   3   2   1   0
     ----------------------------------------
     Value    128  64  32  16   8   4   2   1  (sum = 255)
 
-Masking value is determined by adding or subtracting the place values:
+Mask value is determined by adding or subtracting the place values:
 
 |Place values   |Dec  |Hex  |Bit mask
 |---            |---  |---  |---
